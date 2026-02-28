@@ -1,0 +1,23 @@
+
+{
+  "placeholderImages": [
+    {
+      "id": "meeting-room-101",
+      "description": "Modern meeting room with glass walls",
+      "imageUrl": "https://picsum.photos/seed/room101/800/600",
+      "imageHint": "meeting room"
+    },
+    {
+      "id": "conference-room-a",
+      "description": "Large professional conference room",
+      "imageUrl": "https://picsum.photos/seed/confA/800/600",
+      "imageHint": "conference room"
+    },
+    {
+      "id": "projector-hq",
+      "description": "High-quality office projector",
+      "imageUrl": "https://picsum.photos/seed/projector/800/600",
+      "imageHint": "office projector"
+    }
+  ]
+}
